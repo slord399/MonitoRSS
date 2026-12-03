@@ -19,7 +19,7 @@
     "dotenv": "^17.2.3",
     "fast-uri": "^3.1.9",
     "fastify": "^5.12.7",
-    "feedparser": "^2.2.10",
+    "feedparser": "^2.6.1",
     "handlebars": "^4.7.10",
     "html-to-text": "^10.0.1",
     "lodash": "^4.18.1",
