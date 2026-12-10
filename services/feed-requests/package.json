@@ -72,7 +72,7 @@
     "@mikro-orm/nestjs": "^7.1.0",
     "@mikro-orm/postgresql": "^7.2.6",
     "@monitorss/logger": "^1.1.2",
-    "@nestjs/common": "^11.1.27",
+    "@nestjs/common": "^12.6.3",
     "@nestjs/config": "^12.1.1",
     "@nestjs/core": "^12.6.3",
     "@nestjs/event-emitter": "^12.0.3",
