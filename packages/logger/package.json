@@ -35,7 +35,7 @@
     "jest": "^30.5.2",
     "ts-jest": "^29.4.14",
     "ts-node": "^10.4.0",
-    "typescript": "^5"
+    "typescript": "^7"
   },
   "dependencies": {
     "winston": "^3.3.3"
