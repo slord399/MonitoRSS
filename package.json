@@ -21,7 +21,7 @@
     "e2e:web": "tsx e2e/scripts/run-e2e.ts --project=e2e-web"
   },
   "devDependencies": {
-    "@types/amqplib": "^0.10.6",
+    "@types/amqplib": "^2.2.1",
     "class-transformer": "^0.5.1",
     "class-validator": "^0.15.1"
   },
