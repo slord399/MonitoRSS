@@ -16,7 +16,7 @@
     "feedparser": "^2.6.1",
     "flat": "^6.0.1",
     "html-to-text": "^10.0.1",
-    "node-html-parser": "^9.0.7",
+    "node-html-parser": "^9.0.22",
     "object-path": "^0.11.8",
     "p-retry": "^8.0.1",
     "pg": "^8.23.1",
