@@ -52,7 +52,7 @@
     "e2e:paddle": "npx playwright test --project=paddle"
   },
   "devDependencies": {
-    "@playwright/test": "^1.52.0",
+    "@playwright/test": "^1.66.0",
     "@types/feedparser": "^2.3.0",
     "@types/node": "^26.6.5",
     "@types/nodemailer": "^8.0.2",
