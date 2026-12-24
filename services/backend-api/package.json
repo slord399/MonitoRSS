@@ -9,7 +9,7 @@
     "@fastify/cors": "^11.4.3",
     "@fastify/rate-limit": "^11.3.1",
     "@fastify/secure-session": "^8.4.2",
-    "@fastify/static": "^10.1.6",
+    "@fastify/static": "^11.0.0",
     "@monitorss/contracts": "file:../../packages/contracts",
     "@monitorss/logger": "file:../../packages/logger",
     "@sinclair/typebox": "^0.34.48",
