@@ -54,7 +54,7 @@
   "devDependencies": {
     "@playwright/test": "^1.66.0",
     "@types/feedparser": "^2.3.0",
-    "@types/node": "^26.6.5",
+    "@types/node": "^26.6.12",
     "@types/nodemailer": "^8.0.2",
     "@types/qs": "^6.15.1",
     "prettier": "^3.10.3",
