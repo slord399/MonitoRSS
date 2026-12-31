@@ -100,7 +100,7 @@
   "devDependencies": {
     "@mikro-orm/cli": "^7.2.16",
     "@mikro-orm/migrations": "^7.2.14",
-    "@nestjs/cli": "^12.0.13",
+    "@nestjs/cli": "^12.1.0",
     "@nestjs/platform-express": "^12.7.4",
     "@nestjs/schematics": "^12.1.0",
     "@nestjs/testing": "^11.1.27",
